@@ -1,32 +1,423 @@
-
-    /* CSS样式将在下一部分定义 */
-.container {
-    display: flex;
-    height: 100vh;
+:root {
+    --ink: #12141a;
+    --paper: #f7f4eb;
+    --paper-strong: #fffaf0;
+    --muted: #69707d;
+    --gold: #c8943b;
+    --teal: #27969a;
+    --red: #c64d44;
+    --blue: #3867b7;
+    --line: rgba(18, 20, 26, 0.12);
+    --shadow: 0 22px 60px rgba(9, 11, 18, 0.28);
 }
 
-.left-column, .center-column, .right-column {
-    flex: 1;
-    padding: 15px;
-    opacity: 0.9;
-    overflow-y: auto; /* 添加滚动条 */
+* {
+    box-sizing: border-box;
 }
 
-.left-column {
-    background-color: rgb(255, 255, 255);
+html {
+    scroll-behavior: smooth;
 }
 
-.center-column {
-    background-color: rgba(225, 240, 241, 0);
-    flex: 5; /* 中间栏比较宽 */
+body {
+    position: relative;
+    margin: 0;
+    color: var(--ink);
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+    background:
+        radial-gradient(circle at 18% 18%, rgba(200, 148, 59, 0.24), transparent 28%),
+        radial-gradient(circle at 82% 12%, rgba(39, 150, 154, 0.2), transparent 28%),
+        linear-gradient(135deg, #080a10 0%, #151821 48%, #0b1118 100%);
 }
 
-.right-column {
-    background-color: rgb(255, 255, 255);
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(rgba(8, 10, 16, 0.32), rgba(8, 10, 16, 0.56)),
+        url("img/site-assets/LSG001.png") center 40% / min(82vw, 980px) no-repeat;
+    filter: grayscale(1) contrast(1.2);
+    opacity: 0.34;
+    transform: rotate(-7deg) scale(1.12);
+    transform-origin: center;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255, 250, 240, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 250, 240, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, black, transparent 88%);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
 img {
-            width: 90%;    /* 设置图片宽度为容器的90% */
-            height: auto;   /* 设置图片高度自动，保持图片比例 */
-        }
-        
+    display: block;
+    max-width: 100%;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 72px;
+    padding: 12px clamp(18px, 4vw, 56px);
+    color: #fffaf0;
+    background: rgba(12, 14, 20, 0.82);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.brand img {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.site-nav a {
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.site-nav a:hover,
+.button:hover,
+.link-card:hover,
+.friend-links a:hover {
+    transform: translateY(-2px);
+}
+
+main {
+    position: relative;
+    z-index: 1;
+    width: min(1440px, 100%);
+    margin: 0 auto;
+    padding: clamp(18px, 3vw, 42px);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
+    gap: 24px;
+    min-height: 430px;
+    align-items: center;
+    padding: clamp(24px, 4vw, 48px);
+    background:
+        linear-gradient(90deg, rgba(12, 14, 20, 0.82), rgba(12, 14, 20, 0.26)),
+        url("img/site-assets/LSG001.png") right 8% center / min(54vw, 680px) no-repeat,
+        #171923;
+    color: #fffaf0;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: var(--shadow);
+}
+
+.hero-copy {
+    max-width: 720px;
+}
+
+.eyebrow,
+.panel-label {
+    margin: 0 0 10px;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 18px;
+    font-size: clamp(44px, 7vw, 82px);
+    line-height: 0.95;
+    letter-spacing: 0;
+}
+
+.hero-text {
+    max-width: 560px;
+    margin-bottom: 28px;
+    color: rgba(255, 250, 240, 0.86);
+    font-size: clamp(17px, 1.8vw, 21px);
+    line-height: 1.75;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 18px;
+    font-weight: 800;
+    transition: transform 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.button.primary {
+    color: #171923;
+    background: var(--gold);
+}
+
+.button.secondary {
+    color: #fffaf0;
+    border: 1px solid rgba(255, 250, 240, 0.42);
+}
+
+.hero-logo-panel,
+.side-panel,
+.link-card {
+    background: rgba(255, 250, 240, 0.92);
+    border: 1px solid var(--line);
+    box-shadow: 0 16px 38px rgba(9, 11, 18, 0.18);
+}
+
+.hero-logo-panel {
+    display: grid;
+    place-items: center;
+    padding: clamp(20px, 3vw, 34px);
+    color: var(--ink);
+}
+
+.side-panel h2,
+.section-heading h2 {
+    margin-bottom: 0;
+    font-size: clamp(24px, 3vw, 36px);
+    line-height: 1.1;
+}
+
+.hero-logo-panel img {
+    width: min(300px, 100%);
+    margin: 0 auto;
+    border: 10px solid #fff;
+}
+
+.quick-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.link-card {
+    display: grid;
+    gap: 8px;
+    min-height: 112px;
+    padding: 22px;
+    border-top: 5px solid var(--gold);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.link-card span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.link-card strong {
+    font-size: 22px;
+}
+
+.accent-teal {
+    border-top-color: var(--teal);
+}
+
+.accent-purple {
+    border-top-color: #8060c8;
+}
+
+.accent-red {
+    border-top-color: var(--red);
+}
+
+.accent-blue {
+    border-top-color: var(--blue);
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 24px;
+    align-items: start;
+}
+
+.news-section {
+    min-width: 0;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 14px;
+    color: #fffaf0;
+}
+
+.news-frame {
+    display: block;
+    width: 100%;
+    height: min(86vh, 960px);
+    min-height: 620px;
+    background: var(--paper);
+    border: 0;
+    box-shadow: var(--shadow);
+}
+
+.side-stack {
+    display: grid;
+    gap: 18px;
+}
+
+.side-panel {
+    padding: 22px;
+}
+
+.friend-links {
+    display: grid;
+    gap: 10px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.friend-links a {
+    display: block;
+    padding: 12px 14px;
+    color: #17222d;
+    background: rgba(39, 150, 154, 0.1);
+    border-left: 4px solid var(--teal);
+    font-weight: 700;
+    transition: transform 160ms ease, background 160ms ease;
+}
+
+.image-panel {
+    padding: 0;
+    overflow: hidden;
+}
+
+.mobile-logo-panel {
+    display: none;
+}
+
+.mobile-logo-panel img {
+    width: min(220px, 100%);
+    margin: 0 auto;
+    border: 10px solid #fff;
+}
+
+.image-panel img {
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    padding: 34px;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(200, 148, 59, 0.18), transparent 34%),
+        #11141d;
+}
+
+.site-footer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 28px clamp(18px, 4vw, 56px) 44px;
+    color: rgba(255, 250, 240, 0.74);
+    font-size: 14px;
+}
+
+@media (max-width: 1020px) {
+    .hero,
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        background:
+            linear-gradient(rgba(12, 14, 20, 0.72), rgba(12, 14, 20, 0.72)),
+            url("img/site-assets/LSG001.png") center 18% / min(86vw, 520px) no-repeat,
+            #171923;
+        padding-top: 260px;
+    }
+
+@media (max-width: 680px) {
+    .site-header,
+    .site-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .site-nav {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 190px 20px 24px;
+    }
+
+    .hero .hero-logo-panel {
+        display: none;
+    }
+
+    .mobile-logo-panel {
+        display: block;
+    }
+
+    .quick-links {
+        grid-template-columns: 1fr;
+    }
+
+    .news-frame {
+        height: 78vh;
+        min-height: 520px;
+    }
+}

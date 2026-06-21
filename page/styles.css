@@ -1,0 +1,351 @@
+:root {
+    --ink: #12141a;
+    --paper: #fffaf0;
+    --muted: #66707c;
+    --gold: #c8943b;
+    --teal: #27969a;
+    --red: #c64d44;
+    --line: rgba(18, 20, 26, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+    background:
+        radial-gradient(circle at 18% 16%, rgba(200, 148, 59, 0.24), transparent 30%),
+        radial-gradient(circle at 88% 8%, rgba(39, 150, 154, 0.2), transparent 28%),
+        linear-gradient(135deg, #080a10 0%, #151821 52%, #0b1118 100%);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(rgba(8, 10, 16, 0.38), rgba(8, 10, 16, 0.66)),
+        url("../img/site-assets/LSG001.png") center 38% / min(78vw, 880px) no-repeat;
+    filter: grayscale(1) contrast(1.2);
+    opacity: 0.32;
+    transform: rotate(-7deg) scale(1.12);
+    transform-origin: center;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.page-header {
+    position: relative;
+    z-index: 1;
+    padding: clamp(26px, 6vw, 72px) clamp(18px, 6vw, 84px) 30px;
+    color: var(--paper);
+}
+
+.back-link {
+    display: inline-flex;
+    margin-bottom: 34px;
+    padding: 10px 14px;
+    color: var(--paper);
+    border: 1px solid rgba(255, 250, 240, 0.35);
+    background: rgba(255, 255, 255, 0.08);
+    font-weight: 800;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+h1 {
+    max-width: 900px;
+    margin: 0;
+    font-size: clamp(44px, 8vw, 92px);
+    line-height: 0.96;
+    letter-spacing: 0;
+}
+
+.lead {
+    max-width: 860px;
+    margin: 24px 0 0;
+    color: rgba(255, 250, 240, 0.84);
+    font-size: 20px;
+    line-height: 1.85;
+}
+
+.page-main {
+    position: relative;
+    z-index: 1;
+    width: min(1180px, calc(100% - 36px));
+    margin: 0 auto 64px;
+}
+
+.members-page,
+.games-page {
+    display: grid;
+    gap: 24px;
+}
+
+.member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.member-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+    padding: 24px;
+    background: rgba(255, 250, 240, 0.94);
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 20px 50px rgba(8, 10, 16, 0.24);
+}
+
+.member-card:nth-child(2) {
+    border-top-color: var(--teal);
+}
+
+.member-avatar {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    color: #fffaf0;
+    background: #171923;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.member-info span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.member-info h2 {
+    margin-bottom: 10px;
+}
+
+.member-info p {
+    margin: 0;
+    color: #2d333c;
+    line-height: 1.7;
+}
+
+.story-card,
+.story-footer {
+    background: rgba(255, 250, 240, 0.94);
+    border: 1px solid var(--line);
+    box-shadow: 0 20px 50px rgba(8, 10, 16, 0.24);
+}
+
+.story-index,
+.story-card span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+h2 {
+    margin: 8px 0 18px;
+    font-size: 28px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    background: #fff;
+}
+
+th,
+td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    color: #fffaf0;
+    background: #171923;
+}
+
+td {
+    font-weight: 700;
+}
+
+.story-list {
+    display: grid;
+    gap: 18px;
+}
+
+.story-card {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: clamp(16px, 3vw, 28px);
+    align-items: start;
+    padding: clamp(22px, 4vw, 34px);
+}
+
+.story-index {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    color: var(--gold);
+    background: #171923;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.story-content {
+    min-width: 0;
+}
+
+.story-content h2 {
+    margin: 0 0 12px;
+}
+
+.story-card p,
+.story-footer p {
+    margin: 0;
+    color: #2d333c;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.story-footer {
+    padding: clamp(22px, 4vw, 34px);
+    border-left: 6px solid var(--teal);
+}
+
+.games-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.games-summary div,
+.game-card {
+    background: rgba(255, 250, 240, 0.94);
+    border: 1px solid var(--line);
+    box-shadow: 0 20px 50px rgba(8, 10, 16, 0.24);
+}
+
+.games-summary div {
+    display: grid;
+    gap: 8px;
+    min-height: 120px;
+    padding: 22px;
+    border-top: 5px solid var(--gold);
+}
+
+.games-summary div:nth-child(2) {
+    border-top-color: var(--teal);
+}
+
+.games-summary div:nth-child(3) {
+    border-top-color: #8060c8;
+}
+
+.games-summary span,
+.game-title span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.games-summary strong {
+    font-size: clamp(24px, 4vw, 36px);
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.game-card {
+    display: grid;
+    align-content: start;
+    gap: 18px;
+    min-height: 210px;
+    padding: 22px;
+    border-top: 5px solid rgba(102, 112, 124, 0.35);
+}
+
+.game-card.has-accounts {
+    border-top-color: var(--teal);
+}
+
+.game-title h2 {
+    margin-bottom: 0;
+}
+
+.account-table {
+    display: grid;
+    gap: 12px;
+}
+
+.account-row,
+.account-empty {
+    display: grid;
+    grid-template-columns: 86px minmax(0, 1fr);
+    gap: 8px 12px;
+    align-items: start;
+    padding: 14px;
+    background: rgba(39, 150, 154, 0.1);
+    border-left: 4px solid var(--teal);
+}
+
+.account-empty {
+    background: rgba(102, 112, 124, 0.1);
+    border-left-color: rgba(102, 112, 124, 0.5);
+}
+
+.field-label {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.account-row strong,
+.account-empty strong {
+    color: #17222d;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.empty-state {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 880px) {
+    .games-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .story-card {
+        grid-template-columns: 1fr;
+    }
+}

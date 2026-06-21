@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="../img/logoBlock.png" rel="shortcut icon" type="image/x-icon">
+    <link href="../img/site-assets/LSG.png" rel="shortcut icon" type="image/x-icon">
     <title>LSG</title>
     <script src="../js/vue.min.js"></script>
     <style>
@@ -28,13 +28,13 @@
             background-attachment: fixed;
         }
         .p1{
-            background-image: url(./img/kui.webp);
+            background-image: url(../img/site-assets/LSG002.png);
         }
         .p2{
-            background-image: url(./img/yang.webp);
+            background-image: url(../img/site-assets/LSG003.png);
         }
         .p3{
-            background-image: url(./img/hui.webp);
+            background-image: url(../img/site-assets/LSG005.png);
         }
         .text{
             width: 100%;
@@ -115,7 +115,7 @@
     <div id="LSG" class="container">
         <div class="text textOne">
             <div class="leftLogoBlock">
-                <img class="backHomeImg" src="./img/logoBlock.png" alt="">
+                <img class="backHomeImg" src="../img/site-assets/LSG.png" alt="">
             </div>
             <div class="menuBox">
                 <div v-for="(item,index) in menuList" :key="index" :class="['menuItem',{'menuActive':activeIndex===index}]" @click="goPage(index)">
@@ -134,8 +134,8 @@
             <footer class="footer_2LDn dark_3Lf1">
                 <div class="logos_14Fj tencent_1s2x">
                   <p class="footLogoBox">
-                    <img src="./img/logoBlock.png" alt="tencent-logo" style="width: 80px">
-                    <img src="./img/riot.png" alt="tencent-logo" style="width: 130px">
+                    <img src="../img/site-assets/LSG.png" alt="LSG logo" style="width: 80px">
+                    <img src="../img/site-assets/LSG004.png" alt="LSG badge" style="width: 130px">
                   </p>
                 </div>
                 <div id="afooter">

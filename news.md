@@ -1,3 +1,6 @@
+## 2026.6.21
+* 在AI协助下，LSG网站更新排版
+
 ## 2024年5月8日
 * lsg网站排版更新
 
@@ -5,7 +8,7 @@
 * 伟宝cos 金木研
 * 伟宝与<a href = "https://space.bilibili.com/106246763">失眠熊</a>老师集邮！
 <div style='text-align:center;'>
-<img src = ".\img\smx.jpg" width = "80%">
+<img src = "./img/news-media/smx.jpg" width = "80%">
 </div>
 
 
@@ -17,13 +20,13 @@
 ## 2024年12月31日
 * 伟宝cos太阳骑士逛漫展与一堆人集邮。非常开心。加了很多二次元同好
 <div style='text-align:center;'>
-<img src = ".\img\suo.jpg" width = "80%">
+<img src = "./img/news-media/suo.jpg" width = "80%">
 </div>
 
 ## 2023年12月13日
 * 淘宝上王者了
 <div style='text-align:center;'>
-<img src = ".\img\taogewangzhe.jpg" width = "80%">
+<img src = "./img/news-media/taogewangzhe.jpg" width = "80%">
 </div>
 
 ## 2023年11月10日
@@ -41,6 +44,11 @@
 * cy3486遭受社会主义铁拳
 * 买了aki云。alt云不好用
 * 订阅并使用gpt4
+
+## 2023年7月31日
+LSG购买了GPTPlus的账号和会员，花费235人民币。
+
+> 2026.6.15：多年以后，面对100美刀月费codex，没想到当年尝鲜购买后就再也离不开ai了，再让我吸一口，啊~。
 
 ## 2023年7月22日
 涛宝与伟宝逛漫展
@@ -63,6 +71,11 @@
 ChatGPT 横空出世。
 人类科技文明迈向新时代。
 
+## 2023年2月7日
+LSG购买了GPT3.5的账号M7R4P7M536@yaofafa.top。
+
+> 2026.6.15：多年以后，面对codex，刚刚被ai扶着拿到博士学位的tao将会回想起第一次买了个账号使用大语言模型ai的那个遥远的下午。
+
 ## 2023年1月22日
 ### **春节快乐** ~~♥永远幸福♥~~
 
@@ -75,7 +88,7 @@ ChatGPT 横空出世。
 
 ## 2022年10月14日
 * 虽然很久没更新了不过涛宝pubg也到黄金了
-<div style='text-align:center;'><a href="https://sm.ms/image/kPULh9Oemy3xrQK" target="_blank"><img src=".\img\pubg20.png" alt="QQ图片20221014090433.png" width = "80%"></a></div>
+<div style='text-align:center;'><a href="https://sm.ms/image/kPULh9Oemy3xrQK" target="_blank"><img src="./img/news-media/pubg20.png" alt="QQ图片20221014090433.png" width = "80%"></a></div>
 
 * 最近有很多人在玩ai画图..就是那个stable diffusion
 * 淘宝已经变成apex的形状了
@@ -84,7 +97,7 @@ ChatGPT 横空出世。
 ## 2022年8月7日
 * 玔堷pubg定级到黄金了，会有永久的降落伞皮和一个赛季的ID框框
 <div style='text-align:center;'>
-<img src = ".\img\pubg_cy_gold.jpg" width = "80%">
+<img src = "./img/news-media/pubg_cy_gold.jpg" width = "80%">
 </div>
 
 * 在尝试勾搭淘宝打apex
@@ -106,14 +119,11 @@ ChatGPT 横空出世。
 ## 2022年6月18日
 <p>恭喜： 奶奶常说15投吧 重返白金！</p>
 <div style='text-align:center;'>
-<img src = ".\img\yuyuyu.jpg" width = "80%">
+<img src = "./img/news-media/yuyuyu.jpg" width = "80%">
 </div>
 
 ## 2022年6月6号
 阿雨新电脑到了！恭喜雨宝！
-<div style='text-align:center;'>
-<img src = "https://img.gejiba.com/images/1c6a64d91cfa8860dc1c1008666392f1.jpg" width = "80%">
-</div>
 
 ## 2022年6月5日
 * 我在尽力把网页弄得花哨起来。
@@ -138,7 +148,7 @@ LSG网站创立！
 <p>
 月野雾莅临最强王者境。</br>
 <div style='text-align:center;'>
-    <img src=".\img\yuyewu.png" width = "80%">
+    <img src="./img/news-media/yuyewu.png" width = "80%">
 </div>
 </p></br></br>
 
@@ -146,7 +156,7 @@ LSG网站创立！
 <p>
 甩葱9天从零再入白金, 望周知！恭喜甩葱！</br>
 <div style='text-align:center;'>
-<img src=".\img\shuaicongbaijin.jpg" width = "80%">
+<img src="./img/news-media/shuaicongbaijin.jpg" width = "80%">
 </div></br>
 
 ## 2022年3月16日: 
@@ -154,5 +164,5 @@ LSG网站创立！
 </p>
 
 <div style='text-align:center;'>
-    <img src=".\img\kaibao.png" width = "80%">
+    <img src="./img/news-media/kaibao.png" width = "80%">
 </div></br></br>
