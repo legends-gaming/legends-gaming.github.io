@@ -1,226 +1,184 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LSG 游戏账号</title>
-    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta name="description" content="LSG 战队的游戏账号">
+    <meta name="theme-color" content="#0b0a09">
+    <link rel="icon" href="../img/site-assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="../fonts/lsg-cut.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/700-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/400-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../fonts/lsg-han.css?v=20261222b">
+    <link rel="stylesheet" href="../lsg.css?v=20261222d">
+    <link rel="stylesheet" href="styles.css?v=20261222b">
 </head>
 <body>
-    <header class="page-header">
-        <a class="back-link" href="../index.html">返回首页</a>
-        <p class="eyebrow">Game Accounts</p>
-        <h1>游戏账号</h1>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="LSG 首页">
+            <img src="../img/site-assets/lsg-mark.svg" alt="LSG" width="32" height="36">
+            <span>Legends Gaming</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+            <a href="members.html">成员</a>
+            <a href="games.html" aria-current="page">游戏</a>
+            <a href="history.html">起源</a>
+            <a href="https://github.com/legends-gaming/public-resource" target="_blank" rel="noreferrer">资源</a>
+            <a href="https://github.com/legends-gaming/legends-gaming.github.io/issues" target="_blank" rel="noreferrer">留言</a>
+        </nav>
     </header>
 
-    <main class="page-main games-page">
-        <section class="games-summary" aria-label="游戏账号概览">
-            <div>
-                <span>Games</span>
-                <strong>11</strong>
-            </div>
-            <div>
-                <span>Accounts</span>
-                <strong>7</strong>
-            </div>
-            <div>
-                <span>Member</span>
-                <strong>LSG 涛</strong>
-            </div>
-        </section>
+    <main>
+        <header class="page-header">
+            <a class="back-link" href="../index.html">返回首页</a>
+            <h1>游戏账号</h1>
+            <p class="en" lang="en">Game Accounts</p>
+        </header>
 
-        <section class="game-grid" aria-label="游戏账号列表">
-            <article class="game-card has-accounts">
+        <div class="page-main">
+            <section class="games-summary" aria-label="游戏账号概览">
+                <div><span class="en" lang="en">Games</span><strong>11</strong></div>
+                <div><span class="en" lang="en">Accounts</span><strong>7</strong></div>
+                <div><span class="en" lang="en">Member</span><strong class="member-name">LSG 涛</strong></div>
+            </section>
+
+            <article class="game-row">
                 <div class="game-title">
-                    <span>MOBA</span>
-                    <h2>英雄联盟 League of Legends</h2>
+                    <h2>英雄联盟</h2>
+                    <span class="en" lang="en">League of Legends</span>
+                    <span class="kind" lang="en">MOBA</span>
                 </div>
                 <div class="account-table">
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>比尔吉沃特</strong>
-                        <span class="field-label">ID</span>
-                        <strong>万妈屠#42037</strong>
-                    </div>
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>德玛西亚</strong>
-                        <span class="field-label">ID</span>
-                        <strong>电线杆胳膊折涛哥#35219</strong>
-                    </div>
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>艾欧尼亚</strong>
-                        <span class="field-label">ID</span>
-                        <strong>正义裁量#66795</strong>
-                    </div>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>比尔吉沃特</dd></div>
+                        <div><dt>ID</dt><dd>万妈屠#42037</dd></div>
+                    </dl>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>德玛西亚</dd></div>
+                        <div><dt>ID</dt><dd>电线杆胳膊折涛哥#35219</dd></div>
+                    </dl>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>艾欧尼亚</dd></div>
+                        <div><dt>ID</dt><dd>正义裁量#66795</dd></div>
+                    </dl>
                 </div>
             </article>
-
-            <article class="game-card">
+            <article class="game-row">
                 <div class="game-title">
-                    <span>Hero Shooter</span>
-                    <h2>Apex 英雄 Apex Legends</h2>
-                </div>
-                <div class="account-empty">
-                    <span class="field-label">战队成员</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">大区</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">ID</span>
-                    <strong>暂无</strong>
-                </div>
-            </article>
-
-            <article class="game-card">
-                <div class="game-title">
-                    <span>Battle Royale</span>
-                    <h2>绝地求生 PUBG: BATTLEGROUNDS</h2>
-                </div>
-                <div class="account-empty">
-                    <span class="field-label">战队成员</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">大区</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">ID</span>
-                    <strong>暂无</strong>
-                </div>
-            </article>
-
-            <article class="game-card has-accounts">
-                <div class="game-title">
-                    <span>MOBA</span>
-                    <h2>王者荣耀 Honor of Kings</h2>
+                    <h2>王者荣耀</h2>
+                    <span class="en" lang="en">Honor of Kings</span>
+                    <span class="kind" lang="en">MOBA</span>
                 </div>
                 <div class="account-table">
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>QQ区</strong>
-                        <span class="field-label">ID</span>
-                        <strong>Red蜻蜓队长</strong>
-                    </div>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>QQ区</dd></div>
+                        <div><dt>ID</dt><dd>Red蜻蜓队长</dd></div>
+                    </dl>
                 </div>
             </article>
-
-            <article class="game-card has-accounts">
+            <article class="game-row">
                 <div class="game-title">
-                    <span>Racing</span>
-                    <h2>QQ飞车 QQ Speed</h2>
+                    <h2>QQ飞车</h2>
+                    <span class="en" lang="en">QQ Speed</span>
+                    <span class="kind" lang="en">Racing</span>
                 </div>
                 <div class="account-table">
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>电信区</strong>
-                        <span class="field-label">ID</span>
-                        <strong>用途根本法出版</strong>
-                    </div>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>电信区</dd></div>
+                        <div><dt>ID</dt><dd>用途根本法出版</dd></div>
+                    </dl>
                 </div>
             </article>
-
-            <article class="game-card">
+            <article class="game-row">
                 <div class="game-title">
-                    <span>Hero Shooter</span>
-                    <h2>守望先锋 Overwatch</h2>
-                </div>
-                <div class="account-empty">
-                    <span class="field-label">战队成员</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">大区</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">ID</span>
-                    <strong>暂无</strong>
-                </div>
-            </article>
-
-            <article class="game-card has-accounts">
-                <div class="game-title">
-                    <span>Tactical Shooter</span>
-                    <h2>三角洲行动 Delta Force</h2>
+                    <h2>三角洲行动</h2>
+                    <span class="en" lang="en">Delta Force</span>
+                    <span class="kind" lang="en">Tactical Shooter</span>
                 </div>
                 <div class="account-table">
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>QQ区</strong>
-                        <span class="field-label">ID</span>
-                        <strong>山药蛋骑士</strong>
-                    </div>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>QQ区</dd></div>
+                        <div><dt>ID</dt><dd>山药蛋骑士</dd></div>
+                    </dl>
                 </div>
             </article>
-
-            <article class="game-card">
+            <article class="game-row">
                 <div class="game-title">
-                    <span>Platform</span>
-                    <h2>Steam</h2>
-                </div>
-                <div class="account-empty">
-                    <span class="field-label">战队成员</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">大区</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">ID</span>
-                    <strong>暂无</strong>
-                </div>
-            </article>
-
-            <article class="game-card">
-                <div class="game-title">
-                    <span>Action RPG</span>
-                    <h2>地下城与勇士 Dungeon & Fighter</h2>
-                </div>
-                <div class="account-empty">
-                    <span class="field-label">战队成员</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">大区</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">ID</span>
-                    <strong>暂无</strong>
-                </div>
-            </article>
-
-            <article class="game-card">
-                <div class="game-title">
-                    <span>FPS</span>
-                    <h2>穿越火线 CrossFire</h2>
-                </div>
-                <div class="account-empty">
-                    <span class="field-label">战队成员</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">大区</span>
-                    <strong>暂无</strong>
-                    <span class="field-label">ID</span>
-                    <strong>暂无</strong>
-                </div>
-            </article>
-
-            <article class="game-card has-accounts">
-                <div class="game-title">
-                    <span>Open World RPG</span>
-                    <h2>原神 Genshin Impact</h2>
+                    <h2>原神</h2>
+                    <span class="en" lang="en">Genshin Impact</span>
+                    <span class="kind" lang="en">Open World RPG</span>
                 </div>
                 <div class="account-table">
-                    <div class="account-row">
-                        <span class="field-label">战队成员</span>
-                        <strong>LSG 涛</strong>
-                        <span class="field-label">大区</span>
-                        <strong>官服</strong>
-                        <span class="field-label">ID</span>
-                        <strong>涛子哥UID 106645487</strong>
-                    </div>
+                    <dl class="account-row">
+                        <div><dt>战队成员</dt><dd>LSG 涛</dd></div>
+                        <div><dt>大区</dt><dd>官服</dd></div>
+                        <div><dt>ID</dt><dd>涛子哥UID 106645487</dd></div>
+                    </dl>
                 </div>
             </article>
-        </section>
+
+            <ul class="games-empty" aria-label="暂无账号的游戏">
+                <li>
+                    <div class="game-title">
+                        <h3>Apex 英雄</h3>
+                        <span class="en" lang="en">Apex Legends</span>
+                        <span class="kind" lang="en">Hero Shooter</span>
+                    </div>
+                    <span class="none">暂无</span>
+                </li>
+                <li>
+                    <div class="game-title">
+                        <h3>绝地求生</h3>
+                        <span class="en" lang="en">PUBG: BATTLEGROUNDS</span>
+                        <span class="kind" lang="en">Battle Royale</span>
+                    </div>
+                    <span class="none">暂无</span>
+                </li>
+                <li>
+                    <div class="game-title">
+                        <h3>守望先锋</h3>
+                        <span class="en" lang="en">Overwatch</span>
+                        <span class="kind" lang="en">Hero Shooter</span>
+                    </div>
+                    <span class="none">暂无</span>
+                </li>
+                <li>
+                    <div class="game-title">
+                        <h3>Steam</h3>
+                        <span class="kind" lang="en">Platform</span>
+                    </div>
+                    <span class="none">暂无</span>
+                </li>
+                <li>
+                    <div class="game-title">
+                        <h3>地下城与勇士</h3>
+                        <span class="en" lang="en">Dungeon &amp; Fighter</span>
+                        <span class="kind" lang="en">Action RPG</span>
+                    </div>
+                    <span class="none">暂无</span>
+                </li>
+                <li>
+                    <div class="game-title">
+                        <h3>穿越火线</h3>
+                        <span class="en" lang="en">CrossFire</span>
+                        <span class="kind" lang="en">FPS</span>
+                    </div>
+                    <span class="none">暂无</span>
+                </li>
+            </ul>
+        </div>
     </main>
+
+    <footer class="site-footer">
+        <span>LSG 游戏工作室</span>
+        <span class="en" lang="en">Legends are made together.</span>
+    </footer>
 </body>
 </html>
