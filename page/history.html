@@ -1,55 +1,82 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LSG 起源故事</title>
-    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta name="description" content="LSG 起源故事">
+    <meta name="theme-color" content="#0b0a09">
+    <link rel="icon" href="../img/site-assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="../fonts/lsg-cut.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/700-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/400-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../fonts/lsg-han.css?v=20261222b">
+    <link rel="stylesheet" href="../lsg.css?v=20261222d">
+    <link rel="stylesheet" href="styles.css?v=20261222b">
 </head>
 <body>
-    <header class="page-header">
-        <a class="back-link" href="../index.html">返回首页</a>
-        <p class="eyebrow">Origin</p>
-        <h1>起源故事</h1>
-        <p class="lead">LSG 的故事从一个玩笑开始，后来慢慢变成一群朋友共同使用的名字。</p>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="LSG 首页">
+            <img src="../img/site-assets/lsg-mark.svg" alt="LSG" width="32" height="36">
+            <span>Legends Gaming</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+            <a href="members.html">成员</a>
+            <a href="games.html">游戏</a>
+            <a href="history.html" aria-current="page">起源</a>
+            <a href="https://github.com/legends-gaming/public-resource" target="_blank" rel="noreferrer">资源</a>
+            <a href="https://github.com/legends-gaming/legends-gaming.github.io/issues" target="_blank" rel="noreferrer">留言</a>
+        </nav>
     </header>
 
-    <main class="page-main story-list">
-        <section class="story-card">
-            <span class="story-index">01</span>
-            <div class="story-content">
-                <h2>创始故事</h2>
-                <p>最初的 LSG 来源于一个简单的玩笑。涛宝的本科同学们总是笑称，涛宝在厕所玩手机时，每次都能蹲上半小时，简直是“拉屎怪”。于是，“LSG”这个名字就这么被戏称了起来。</p>
-            </div>
-        </section>
+    <main>
+        <header class="page-header">
+            <a class="back-link" href="../index.html">返回首页</a>
+            <h1>起源故事</h1>
+            <p class="en" lang="en">Origin</p>
+            <p class="lead">LSG 的故事从一个玩笑开始，后来慢慢变成一群朋友共同使用的名字。</p>
+        </header>
 
-        <section class="story-card">
-            <span class="story-index">02</span>
-            <div class="story-content">
-                <h2>从玩笑到正式</h2>
-                <p>当我们决定参加网吧比赛时，我们意识到需要一个更加正式、有力的名称。那时，我们决定赋予“LSG”一个全新的意义。它代表了“Legends Gaming” —— 传奇游戏俱乐部。我们团队里的每个人都有自己的故事和传奇，因此我们选择了复数形式，并加上了一个“s”。</p>
-            </div>
-        </section>
+        <div class="page-main">
+            <section class="story-card">
+                <span class="story-index" aria-hidden="true">01</span>
+                <div class="story-content">
+                    <h2>创始故事</h2>
+                    <p>最初的 LSG 来源于一个简单的玩笑。涛宝的本科同学们总是笑称，涛宝在厕所玩手机时，每次都能蹲上半小时，简直是“拉屎怪”。于是，“LSG”这个名字就这么被戏称了起来。</p>
+                </div>
+            </section>
 
-        <section class="story-card">
-            <span class="story-index">03</span>
-            <div class="story-content">
-                <h2>别名与身份</h2>
-                <p>除了“Legends Gaming”，我们还有另一个别名——“Learning Support Group”。这不仅代表我们是一个学习和支持的团队，也意味着我们在成长的过程中，始终互相扶持，一同前进。</p>
-            </div>
-        </section>
+            <section class="story-card">
+                <span class="story-index" aria-hidden="true">02</span>
+                <div class="story-content">
+                    <h2>从玩笑到正式</h2>
+                    <p>当我们决定参加网吧比赛时，我们意识到需要一个更加正式、有力的名称。那时，我们决定赋予“LSG”一个全新的意义。它代表了“Legends Gaming” —— 传奇游戏俱乐部。我们团队里的每个人都有自己的故事和传奇，因此我们选择了复数形式，并加上了一个“s”。</p>
+                </div>
+            </section>
 
-        <section class="story-card">
-            <span class="story-index">04</span>
-            <div class="story-content">
-                <h2>游戏领域的拓展</h2>
-                <p>最初，我们是一个专注于《英雄联盟》的战队。但随着时间的推移，其他游戏的朋友也纷纷加入我们的队伍。现在，LSG 已经不再是一个单一游戏的战队，而是跨足了多个游戏领域。</p>
-            </div>
-        </section>
+            <section class="story-card">
+                <span class="story-index" aria-hidden="true">03</span>
+                <div class="story-content">
+                    <h2>别名与身份</h2>
+                    <p>除了“Legends Gaming”，我们还有另一个别名——“Learning Support Group”。这不仅代表我们是一个学习和支持的团队，也意味着我们在成长的过程中，始终互相扶持，一同前进。</p>
+                </div>
+            </section>
 
-        <footer class="story-footer">
-            <p>从一个简单的笑话，到现在的全能战队，LSG 的历程见证了我们的成长与坚持。</p>
-        </footer>
+            <section class="story-card">
+                <span class="story-index" aria-hidden="true">04</span>
+                <div class="story-content">
+                    <h2>游戏领域的拓展</h2>
+                    <p>最初，我们是一个专注于《英雄联盟》的战队。但随着时间的推移，其他游戏的朋友也纷纷加入我们的队伍。现在，LSG 已经不再是一个单一游戏的战队，而是跨足了多个游戏领域。</p>
+                </div>
+            </section>
+
+            <p class="story-footer">从一个简单的笑话，到现在的全能战队，LSG 的历程见证了我们的成长与坚持。</p>
+        </div>
     </main>
+
+    <footer class="site-footer">
+        <span>LSG 游戏工作室</span>
+        <span class="en" lang="en">Legends are made together.</span>
+    </footer>
 </body>
 </html>

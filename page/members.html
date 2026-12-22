@@ -1,38 +1,64 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LSG 战队成员</title>
-    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta name="description" content="LSG 战队成员">
+    <meta name="theme-color" content="#0b0a09">
+    <link rel="icon" href="../img/site-assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="../fonts/lsg-cut.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/700-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/400-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../fonts/lsg-han.css?v=20261222b">
+    <link rel="stylesheet" href="../lsg.css?v=20261222d">
+    <link rel="stylesheet" href="styles.css?v=20261222b">
 </head>
 <body>
-    <header class="page-header">
-        <a class="back-link" href="../index.html">返回首页</a>
-        <p class="eyebrow">Roster</p>
-        <h1>LSG 战队成员</h1>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="LSG 首页">
+            <img src="../img/site-assets/lsg-mark.svg" alt="LSG" width="32" height="36">
+            <span>Legends Gaming</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+            <a href="members.html" aria-current="page">成员</a>
+            <a href="games.html">游戏</a>
+            <a href="history.html">起源</a>
+            <a href="https://github.com/legends-gaming/public-resource" target="_blank" rel="noreferrer">资源</a>
+            <a href="https://github.com/legends-gaming/legends-gaming.github.io/issues" target="_blank" rel="noreferrer">留言</a>
+        </nav>
     </header>
 
-    <main class="page-main members-page">
-        <section class="member-grid" aria-label="成员列表">
+    <main>
+        <header class="page-header">
+            <a class="back-link" href="../index.html">返回首页</a>
+            <h1>LSG 战队成员</h1>
+            <p class="en" lang="en">Roster</p>
+        </header>
+
+        <section class="page-main member-grid" aria-label="成员列表">
             <article class="member-card">
-                <div class="member-avatar">涛</div>
+                <div class="member-avatar" aria-hidden="true">涛</div>
                 <div class="member-info">
-                    <span>LSG Member</span>
                     <h2>LSG 涛</h2>
+                    <span class="en" lang="en">LSG Member</span>
                     <p>LSG 成员之一。</p>
                 </div>
             </article>
-
             <article class="member-card">
-                <div class="member-avatar">玔</div>
+                <div class="member-avatar" aria-hidden="true">玔</div>
                 <div class="member-info">
-                    <span>LSG Member</span>
                     <h2>LSG 玔堷</h2>
+                    <span class="en" lang="en">LSG Member</span>
                     <p>LSG 成员之一。</p>
                 </div>
             </article>
         </section>
     </main>
+
+    <footer class="site-footer">
+        <span>LSG 游戏工作室</span>
+        <span class="en" lang="en">Legends are made together.</span>
+    </footer>
 </body>
 </html>

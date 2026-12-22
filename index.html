@@ -4,12 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LSG | Legends Gaming</title>
-    <link rel="stylesheet" href="lsg.css">
+    <meta name="description" content="臭打游戏的，也认真记录每一次开黑、整活、上分和相聚。">
+    <meta name="theme-color" content="#0b0a09">
+    <link rel="icon" href="img/site-assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/lsg-cut.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/han/700-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/han/400-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="fonts/lsg-han.css?v=20261222b">
+    <link rel="modulepreload" href="js/hero.js?v=20261222d">
+    <link rel="modulepreload" href="js/mark3d.js?v=20261222d">
+    <link rel="stylesheet" href="lsg.css?v=20261222d">
 </head>
 <body>
     <header class="site-header">
         <a class="brand" href="index.html" aria-label="LSG 首页">
-            <img src="img/site-assets/LSG.png" alt="LSG">
+            <img src="img/site-assets/lsg-mark.svg" alt="LSG" width="32" height="36">
             <span>Legends Gaming</span>
         </a>
         <nav class="site-nav" aria-label="主导航">
@@ -23,80 +32,104 @@
 
     <main>
         <section class="hero">
+            <div class="hero-stage" aria-hidden="true"><canvas></canvas></div>
+            <svg class="hero-mark" viewBox="0 0 291 329" aria-hidden="true">
+                <defs><linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="70" y1="-10" x2="215" y2="258">
+                        <stop offset="0" stop-color="#957951"/><stop offset=".45" stop-color="#cdb893"/><stop offset=".66" stop-color="#e5c7a1"/><stop offset="1" stop-color="#a4875d"/>
+                    </linearGradient></defs>
+                <path class="piece-l" fill="url(#gold)" d="M 58.58 0 L 0.01 40.52 L 0.01 241.53 L 152.83 328.64 L 204.76 295.96 L 58.58 214.3 Z"/>
+                <path class="piece-g" fill="url(#gold)" d="M 290.99 131.72 L 290.99 38.22 L 235.75 0 L 86.12 0 L 86.12 194.22 L 232.95 279.95 L 290.99 242.71 L 290.99 164.02 L 193.18 106.8 L 193.18 161.08 L 244.14 190.89 L 244.14 224.91 L 144.69 167.33 L 144.69 46.86 L 244.14 46.86 L 244.14 107.74 Z"/>
+            </svg>
             <div class="hero-copy">
-                <p class="eyebrow">LSG Studio</p>
-                <h1>Legends Gaming</h1>
+                <h1 class="wordmark">
+                    <span class="sr-only">Legends Gaming</span>
+                    <svg viewBox="0 0 319 103" aria-hidden="true">
+                        <path d="M -0 0 L 14.87 0 L 14.87 34.49 L 37.16 34.49 L 37.16 46.28 L -0 46.28 Z M 40.5 0 L 79.02 0 L 79.02 11.78 L 55.36 11.78 L 55.36 17.25 L 74.82 17.25 L 74.82 29.03 L 55.36 29.03 L 55.36 34.49 L 79.02 34.49 L 79.02 46.28 L 40.5 46.28 Z M 126.76 17.25 L 126.76 46.28 L 115.61 46.28 L 115.61 42.22 C 113.58 44.7 110.65 46.27 107.4 46.28 L 95.01 46.28 C 88.92 46.28 83.94 40.74 83.94 34.05 L 83.94 12.24 C 83.94 5.51 88.94 0.01 95.04 0.01 L 126.84 0.01 L 126.84 11.78 L 102.25 11.78 C 100.39 11.78 98.8 13.04 98.8 14.52 L 98.8 31.76 C 98.8 33.24 100.39 34.5 102.25 34.5 L 112.16 34.5 C 114.03 34.5 115.61 33.24 115.61 31.76 L 115.61 29.03 L 104.46 29.03 L 104.46 17.25 Z M 132.84 0 L 171.36 0 L 171.36 11.78 L 147.71 11.78 L 147.71 17.25 L 167.17 17.25 L 167.17 29.03 L 147.71 29.03 L 147.71 34.49 L 171.36 34.49 L 171.36 46.28 L 132.84 46.28 Z M 220.88 0 L 220.88 46.28 L 215.05 46.28 L 206.01 38.39 L 191.15 25.42 L 191.15 46.28 L 176.28 46.28 L 176.28 0 L 182.11 0 L 191.15 7.89 L 206.01 20.87 L 206.01 0 Z M 253.21 34.5 C 255.07 34.5 256.66 33.24 256.66 31.76 L 256.66 14.52 C 256.66 13.04 255.07 11.78 253.21 11.78 L 241.79 11.78 L 241.79 34.5 Z M 260.42 0.01 C 266.52 0.01 271.52 5.51 271.52 12.24 L 271.52 9.88 C 271.53 10.81 271.52 11.78 271.52 12.77 L 271.52 34.05 C 271.52 40.76 266.54 46.26 260.45 46.28 L 226.92 46.28 L 226.92 0.01 Z M 315.89 11.66 L 292.57 11.66 C 291.86 11.66 291.27 12.23 291.18 13.01 C 291.09 13.78 291.53 14.5 292.21 14.7 L 301.94 17.53 C 307.51 19.16 312.6 20.24 315.89 24.98 C 315.89 24.6 317.21 27.33 317.39 27.76 C 318.28 29.92 318.64 32.36 318.34 34.88 C 317.67 40.57 313.82 44.97 308.89 46.03 C 308.14 46.19 307.36 46.28 306.56 46.28 L 276.72 46.28 L 276.72 33.31 L 300.04 33.31 C 300.75 33.31 301.35 32.73 301.44 31.96 C 301.53 31.19 301.09 30.47 300.41 30.26 L 290.68 27.44 C 284.94 25.76 279.44 25.05 276.76 18.52 C 275.87 16.37 275.51 13.92 275.8 11.4 C 276.47 5.71 280.33 1.32 285.26 0.25 C 286.01 0.09 286.79 0.01 287.58 0.01 L 315.89 0.01 Z"/>
+                        <path transform="translate(0 56)" d="M 42.99 17.25 L 42.99 46.28 L 31.83 46.28 L 31.83 42.22 C 29.8 44.7 26.87 46.27 23.62 46.28 L 11.23 46.28 C 5.14 46.28 0.16 40.74 0.16 34.05 L 0.16 12.24 C 0.16 5.51 5.16 0.01 11.26 0.01 L 43.06 0.01 L 43.06 11.78 L 18.47 11.78 C 16.61 11.78 15.03 13.04 15.03 14.52 L 15.03 31.76 C 15.03 33.24 16.61 34.5 18.47 34.5 L 28.39 34.5 C 30.25 34.5 31.83 33.24 31.83 31.76 L 31.83 29.03 L 20.69 29.03 L 20.69 17.25 Z M 75.64 28.81 L 71.58 10.1 L 67.52 28.81 Z M 97.16 46.28 L 81.73 46.28 L 79.75 40.59 L 63.41 40.59 L 61.42 46.28 L 46 46.28 L 59.68 0 L 83.48 0 Z M 141.06 7.89 L 150.1 0 L 155.92 0 L 155.92 46.28 L 141.06 46.28 L 141.06 25.42 L 128.03 36.8 L 114.99 25.42 L 114.99 46.28 L 100.12 46.28 L 100.12 0 L 105.95 0 L 114.99 7.89 L 128.03 19.26 Z M 161.98 0 L 176.85 0 L 176.85 46.28 L 161.98 46.28 Z M 227.46 0 L 227.46 46.28 L 221.64 46.28 L 212.6 38.39 L 197.73 25.42 L 197.73 46.28 L 182.86 46.28 L 182.86 0 L 188.69 0 L 197.73 7.89 L 212.6 20.87 L 212.6 0 Z M 276.33 17.25 L 276.33 46.28 L 265.17 46.28 L 265.17 42.22 C 263.15 44.7 260.21 46.27 256.96 46.28 L 244.57 46.28 C 238.49 46.28 233.5 40.74 233.5 34.05 L 233.5 12.24 C 233.5 5.51 238.5 0.01 244.6 0.01 L 276.4 0.01 L 276.4 11.78 L 251.81 11.78 C 249.95 11.78 248.37 13.04 248.37 14.52 L 248.37 31.76 C 248.37 33.24 249.95 34.5 251.81 34.5 L 261.72 34.5 C 263.6 34.5 265.18 33.24 265.18 31.76 L 265.18 29.03 L 254.03 29.03 L 254.03 17.25 Z"/>
+                    </svg>
+                </h1>
                 <p class="hero-text">臭打游戏的，也认真记录每一次开黑、整活、上分和相聚。</p>
                 <div class="hero-actions">
-                    <a class="button primary" href="#news">战队动态</a>
-                    <a class="button secondary" href="page/history.html">了解起源</a>
+                    <a class="button" href="#news">战队动态</a>
+                    <a class="text-link" href="page/history.html">了解起源</a>
                 </div>
+                <p class="hero-studio en" lang="en">LSG Studio</p>
             </div>
-            <aside class="hero-logo-panel" aria-label="LSG 标志">
-                <img src="img/site-assets/LSG002.png" alt="LSG 徽章">
-            </aside>
+            <button class="hero-pause" type="button" aria-label="暂停动画" hidden></button>
         </section>
 
         <section class="quick-links" aria-label="站点入口">
-            <a class="link-card accent-gold" href="page/members.html">
-                <span>Roster</span>
+            <a class="link-card" href="page/members.html">
+                <span class="en" lang="en">Roster</span>
                 <strong>成员介绍</strong>
             </a>
-            <a class="link-card accent-purple" href="page/games.html">
-                <span>Games</span>
+            <a class="link-card" href="page/games.html">
+                <span class="en" lang="en">Games</span>
                 <strong>游戏账号</strong>
             </a>
-            <a class="link-card accent-teal" href="page/history.html">
-                <span>Origin</span>
+            <a class="link-card" href="page/history.html">
+                <span class="en" lang="en">Origin</span>
                 <strong>起源故事</strong>
             </a>
-            <a class="link-card accent-red" href="https://github.com/legends-gaming/public-resource" target="_blank" rel="noreferrer">
-                <span>Resources</span>
+            <a class="link-card" href="https://github.com/legends-gaming/public-resource" target="_blank" rel="noreferrer">
+                <span class="en" lang="en">Resources</span>
                 <strong>战队资源</strong>
             </a>
-            <a class="link-card accent-blue" href="https://github.com/legends-gaming/legends-gaming.github.io/issues" target="_blank" rel="noreferrer">
-                <span>Board</span>
+            <a class="link-card" href="https://github.com/legends-gaming/legends-gaming.github.io/issues" target="_blank" rel="noreferrer">
+                <span class="en" lang="en">Board</span>
                 <strong>留言板</strong>
             </a>
         </section>
 
-        <section class="content-grid">
+        <div class="content-grid">
             <section id="news" class="news-section">
                 <div class="section-heading">
-                    <p class="eyebrow">Updates</p>
                     <h2>战队动态</h2>
+                    <span class="en" lang="en">Updates</span>
                 </div>
-                <iframe class="news-frame" src="news.html?v=20260621" title="LSG 战队动态"></iframe>
+                <div id="news-list">
+                    <p class="news-status">正在加载动态…</p>
+                    <noscript><p class="news-status">浏览器没有开启 JavaScript，可以<a href="news.md">直接看动态原文</a>。</p></noscript>
+                </div>
+
+                <section class="comments-section" aria-label="动态留言">
+                    <div class="section-heading">
+                        <h2>动态留言</h2>
+                        <span class="en" lang="en">Comments</span>
+                    </div>
+                    <p class="comments-note">使用 GitHub 账号留言，内容会保存到本仓库的 Issues 中。</p>
+                    <script src="https://utteranc.es/client.js"
+                            repo="legends-gaming/legends-gaming.github.io"
+                            issue-term="news"
+                            theme="photon-dark"
+                            crossorigin="anonymous"
+                            async>
+                    </script>
+                </section>
             </section>
 
-            <aside class="side-stack" aria-label="友情链接">
-                <section class="side-panel mobile-logo-panel">
-                    <img src="img/site-assets/LSG003.png" alt="LSG 徽章">
-                </section>
-
-                <section class="side-panel">
-                    <p class="panel-label">Live & Links</p>
+            <aside class="friends" aria-label="友情链接">
+                <div class="section-heading">
                     <h2>友情链接</h2>
-                    <ul class="friend-links">
-                        <li><a href="https://live.bilibili.com/3009045" target="_blank" rel="noreferrer">涛子哥的直播间</a></li>
-                        <li><a href="https://space.bilibili.com/249268813" target="_blank" rel="noreferrer">阿雨的 bilibili</a></li>
-                        <li><a href="https://space.bilibili.com/249268813" target="_blank" rel="noreferrer">浅念直播间</a></li>
-                        <li><a href="https://space.bilibili.com/179462606" target="_blank" rel="noreferrer">花海 bilibili</a></li>
-                        <li><a href="https://cy3486.github.io" target="_blank" rel="noreferrer">玔堷的主页</a></li>
-                        <li><a href="http://Hiromon.online" target="_blank" rel="noreferrer">Hiromon 的主页</a></li>
-                    </ul>
-                </section>
-
-                <section class="side-panel image-panel logo-panel">
-                    <img src="img/site-assets/LSG004.png" alt="LSG 标志">
-                </section>
+                    <span class="en" lang="en">Live &amp; Links</span>
+                </div>
+                <ul class="friend-links">
+                    <li><a href="https://live.bilibili.com/3009045" target="_blank" rel="noreferrer">涛子哥的直播间</a></li>
+                    <li><a href="https://space.bilibili.com/249268813" target="_blank" rel="noreferrer">阿雨的 bilibili</a></li>
+                    <li><a href="https://space.bilibili.com/249268813" target="_blank" rel="noreferrer">浅念直播间</a></li>
+                    <li><a href="https://space.bilibili.com/179462606" target="_blank" rel="noreferrer">花海 bilibili</a></li>
+                    <li><a href="https://cy3486.github.io" target="_blank" rel="noreferrer">玔堷的主页</a></li>
+                    <li><a href="http://Hiromon.online" target="_blank" rel="noreferrer">Hiromon 的主页</a></li>
+                </ul>
             </aside>
-        </section>
+        </div>
     </main>
 
     <footer class="site-footer">
         <span>LSG 游戏工作室</span>
-        <span>Legends are made together.</span>
+        <span class="en" lang="en">Legends are made together.</span>
     </footer>
+    <script src="js/news.js?v=20261222b"></script>
+    <script type="module" src="js/hero.js?v=20261222d"></script>
 </body>
 </html>
