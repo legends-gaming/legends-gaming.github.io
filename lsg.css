@@ -638,6 +638,7 @@ main {
     display: block;
     padding: 13px 0;
     border-top: 1px solid var(--line);
+    overflow-wrap: anywhere;
     transition: color 0.2s, padding-left 0.3s var(--ease);
 }
 
@@ -658,6 +659,10 @@ main {
     color: var(--muted);
     border-top: 1px solid var(--line);
     font-size: 15px;
+}
+
+.site-footer a:hover {
+    color: var(--gold);
 }
 
 .site-footer .en {

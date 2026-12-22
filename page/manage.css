@@ -1,0 +1,538 @@
+/* 管理页：配色、切角、按钮沿用 lsg.css */
+.manage {
+    width: min(960px, 100% - 2 * var(--gutter));
+    margin: 0 auto;
+    padding: clamp(40px, 7vw, 80px) 0 96px;
+}
+
+.has-pending .manage {
+    padding-bottom: 180px;
+}
+
+.manage h1 {
+    font: 700 clamp(38px, 6vw, 60px)/1.15 var(--display);
+}
+
+.manage-intro {
+    max-width: 36em;
+    margin-top: 14px;
+    color: var(--muted);
+}
+
+.manage ul,
+.sheet ul,
+.sheet ol {
+    padding: 0;
+    list-style: none;
+}
+
+/* 上次提交的状态 */
+.notice {
+    margin-top: 28px;
+    padding: 18px 24px;
+    background: var(--surface);
+    clip-path: var(--cut);
+    --cx: 18px;
+    --cy: 11px;
+}
+
+.notice[hidden] {
+    display: none;
+}
+
+.notice div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    align-items: center;
+}
+
+.notice a,
+.notice .plain {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    color: var(--gold);
+    text-decoration: underline;
+    text-decoration-color: var(--gold-deep);
+    text-underline-offset: 4px;
+}
+
+/* 分类 */
+.tabs {
+    display: flex;
+    gap: 4px;
+    margin: 36px 0 28px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    box-shadow: inset 0 -1px var(--line);
+}
+
+.tabs button {
+    flex: none;
+    min-height: 48px;
+    padding: 0 16px;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    font: 700 17px/1 var(--body);
+    cursor: pointer;
+}
+
+.tabs button:hover {
+    color: var(--ink);
+}
+
+.tabs [aria-current] {
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+.tabs button:focus-visible {
+    outline-offset: -4px;
+}
+
+.count {
+    display: inline-block;
+    min-width: 22px;
+    margin-left: 8px;
+    padding: 4px 6px;
+    color: var(--on-gold);
+    background: var(--gold);
+    font-size: 13px;
+    text-align: center;
+}
+
+.badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 5px 8px;
+    color: var(--gold);
+    background: var(--surface-2);
+    font: 400 13px/1 var(--body);
+    vertical-align: 3px;
+}
+
+/* 列表 */
+.rows {
+    margin-top: 24px;
+}
+
+.row {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.what {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    min-width: 0;
+}
+
+.what > div:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* 用正文字体：标题字体的英文只有大写，编辑时要看到原样 */
+.what h3 {
+    font: 700 19px/1.5 var(--body);
+}
+
+.what p,
+.what li {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.what > img {
+    flex: none;
+    width: 84px;
+    height: 64px;
+    object-fit: cover;
+    clip-path: var(--cut);
+    --cx: 12px;
+    --cy: 8px;
+}
+
+.mini-avatar {
+    display: grid;
+    flex: none;
+    width: 56px;
+    height: 56px;
+    place-items: center;
+    overflow: hidden;
+    color: var(--on-gold);
+    background: var(--gold-fill);
+    clip-path: var(--cut);
+    font: 700 26px/1 var(--display);
+    --cx: 12px;
+    --cy: 8px;
+}
+
+.mini-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.acts {
+    display: flex;
+    flex: none;
+    gap: 4px;
+}
+
+.plain {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 12px;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    font: 400 16px/1 var(--body);
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.plain:hover,
+.plain.strong {
+    color: var(--gold);
+}
+
+.plain:disabled {
+    color: var(--muted);
+    cursor: default;
+}
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.sr-only:focus-visible + .pic label,
+.sr-only:focus-visible + label {
+    outline: 2px solid var(--gold);
+}
+
+/* 底部的发布条 */
+.pending {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 5;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    padding: 16px var(--gutter) calc(16px + env(safe-area-inset-bottom));
+    background: var(--surface);
+    border-top: 1px solid var(--gold-deep);
+}
+
+.pending[hidden] {
+    display: none;
+}
+
+/* 弹窗 */
+.sheet {
+    width: min(680px, 100% - 32px);
+    max-width: none;
+    max-height: calc(100% - 32px);
+    padding: 28px clamp(20px, 5vw, 40px) 32px;
+    overflow: auto;
+    overscroll-behavior: contain;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--gold-deep);
+}
+
+.sheet::backdrop {
+    background: rgb(5 4 3 / 78%);
+}
+
+.sheet header {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.sheet header .plain {
+    margin-right: -12px;
+}
+
+.sheet h2:focus {
+    outline: none;
+}
+
+.sheet h2 {
+    font: 700 27px/1.35 var(--display);
+    overflow-wrap: anywhere;
+}
+
+.sheet form > p > .plain {
+    display: flex;
+    margin-left: -12px;
+}
+
+.sheet > p + p {
+    margin-top: 10px;
+}
+
+.sheet footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 20px;
+    align-items: center;
+    margin-top: 28px;
+}
+
+.field + .field,
+.changes + * {
+    margin-top: 24px;
+}
+
+.field > label,
+.field > .label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.field small,
+.changes small {
+    margin-left: 8px;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.sheet input:not([type="file"], .sr-only),
+.sheet textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 11px 14px;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1px solid #6f6250;
+    border-radius: 0;
+    font: 400 17px/1.6 var(--body);
+}
+
+.sheet textarea {
+    display: block;
+    resize: vertical;
+}
+
+.sheet ::placeholder {
+    color: #8d8374;
+    opacity: 1;
+}
+
+.sheet input:focus-visible,
+.sheet textarea:focus-visible {
+    border-color: var(--gold);
+    outline: 1px solid var(--gold);
+    outline-offset: 0;
+}
+
+.faint {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.field > .faint {
+    margin-top: 8px;
+}
+
+.error {
+    margin-top: 18px;
+    color: #ff9d86;
+}
+
+.error:empty,
+.sheet [role="status"]:empty {
+    display: none;
+}
+
+.news-edit .entry-body {
+    margin-top: 6px;
+    padding: 18px 20px;
+    background: var(--bg);
+}
+
+.news-edit .entry-body ul {
+    padding: 0;
+}
+
+.news-edit label.plain {
+    margin-left: -12px;
+    color: var(--gold);
+}
+
+.pic {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.pic img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    clip-path: var(--cut);
+    --cx: 14px;
+    --cy: 9px;
+}
+
+.pic label {
+    color: var(--gold);
+}
+
+.account-line {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 8px 12px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+}
+
+.account-line span {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.account-line .plain {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-left: -12px;
+}
+
+.account-edit + .plain {
+    margin-left: -12px;
+    color: var(--gold);
+}
+
+.changes li {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+
+.changes .lost {
+    display: block;
+    padding: 12px 0 4px;
+    color: #ff9d86;
+}
+
+.changes .lost .acts {
+    margin-left: -12px;
+}
+
+/* 对不上的草稿：原来写的内容要看得到、能复制 */
+.draft {
+    max-height: 160px;
+    margin-top: 8px;
+    padding: 12px 16px;
+    overflow: auto;
+    color: var(--ink);
+    background: var(--bg);
+    font-size: 16px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 审批别人的申请：全部展开，不留要滚动才看得到的部分 */
+.draft.full {
+    max-height: none;
+}
+
+.draft img {
+    max-height: 220px;
+    margin-top: 10px;
+}
+
+.changes .check {
+    display: block;
+    padding: 12px 0 4px;
+}
+
+.check .acts {
+    margin-left: -12px;
+}
+
+.choices {
+    display: grid;
+    justify-items: start;
+    margin-top: 14px;
+}
+
+.choices .plain {
+    min-height: 48px;
+    padding: 8px 0;
+    line-height: 1.5;
+    text-align: left;
+    white-space: normal;
+}
+
+.sheet .steps {
+    margin-top: 14px;
+    padding-left: 1.4em;
+    list-style: decimal;
+}
+
+.steps a {
+    color: var(--gold);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+    /* 六个分类排两行，不用横着滑才看得到 */
+    .tabs {
+        flex-wrap: wrap;
+        gap: 0;
+        overflow: visible;
+        box-shadow: none;
+    }
+
+    .tabs button {
+        flex: 1 0 33.3%;
+        padding: 0 6px;
+        border-bottom-color: var(--line);
+    }
+
+    .row {
+        display: block;
+        padding: 18px 0 8px;
+    }
+
+    .acts {
+        margin: 6px 0 0 -12px;
+    }
+
+    .account-line {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .account-line label:nth-of-type(3) {
+        grid-column: 1 / -1;
+    }
+
+    .pending {
+        justify-content: space-between;
+    }
+}
