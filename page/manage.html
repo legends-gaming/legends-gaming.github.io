@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com; form-action 'self'; base-uri 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>管理 | LSG</title>
+    <meta name="theme-color" content="#0b0a09">
+    <link rel="icon" href="../img/site-assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="../fonts/lsg-cut.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/700-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/han/400-site.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../fonts/lsg-han.css?v=20261222b">
+    <link rel="stylesheet" href="../lsg.css?v=20261222e">
+    <link rel="stylesheet" href="manage.css?v=20261222e">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="LSG 首页">
+            <img src="../img/site-assets/lsg-mark.svg" alt="LSG" width="32" height="36">
+            <span>Legends Gaming</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+            <a href="members.html">成员</a>
+            <a href="games.html">游戏</a>
+            <a href="history.html">起源</a>
+            <a href="https://github.com/legends-gaming/public-resource" target="_blank" rel="noreferrer">资源</a>
+            <a href="https://github.com/legends-gaming/legends-gaming.github.io/issues" target="_blank" rel="noreferrer">留言</a>
+        </nav>
+    </header>
+
+    <main class="manage">
+        <h1>管理官网</h1>
+        <p class="manage-intro">在这里添加和修改官网内容，改完点“发布”。没发布的改动只存在这台设备上，关掉页面也不会丢。</p>
+        <div class="notice" role="status" hidden></div>
+        <nav class="tabs" aria-label="内容分类"></nav>
+        <section class="panel"><p class="news-status">正在加载…</p></section>
+        <noscript><p class="news-status">管理页需要开启 JavaScript。</p></noscript>
+    </main>
+
+    <div class="pending" hidden>
+        <p></p>
+        <button class="button" type="button">发布</button>
+    </div>
+
+    <dialog class="sheet" aria-labelledby="sheet-title"></dialog>
+    <script type="module" src="../js/manage.js?v=20261222e"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+[
+  {
+    "name": "英雄联盟",
+    "en": "League of Legends",
+    "kind": "MOBA",
+    "accounts": [
+      {
+        "member": "LSG 涛",
+        "region": "比尔吉沃特",
+        "id": "万妈屠#42037"
+      },
+      {
+        "member": "LSG 涛",
+        "region": "德玛西亚",
+        "id": "电线杆胳膊折涛哥#35219"
+      },
+      {
+        "member": "LSG 涛",
+        "region": "艾欧尼亚",
+        "id": "正义裁量#66795"
+      }
+    ]
+  },
+  {
+    "name": "王者荣耀",
+    "en": "Honor of Kings",
+    "kind": "MOBA",
+    "accounts": [
+      {
+        "member": "LSG 涛",
+        "region": "QQ区",
+        "id": "Red蜻蜓队长"
+      }
+    ]
+  },
+  {
+    "name": "QQ飞车",
+    "en": "QQ Speed",
+    "kind": "Racing",
+    "accounts": [
+      {
+        "member": "LSG 涛",
+        "region": "电信区",
+        "id": "用途根本法出版"
+      }
+    ]
+  },
+  {
+    "name": "三角洲行动",
+    "en": "Delta Force",
+    "kind": "Tactical Shooter",
+    "accounts": [
+      {
+        "member": "LSG 涛",
+        "region": "QQ区",
+        "id": "山药蛋骑士"
+      }
+    ]
+  },
+  {
+    "name": "原神",
+    "en": "Genshin Impact",
+    "kind": "Open World RPG",
+    "accounts": [
+      {
+        "member": "LSG 涛",
+        "region": "官服",
+        "id": "涛子哥UID 106645487"
+      }
+    ]
+  },
+  {
+    "name": "Apex 英雄",
+    "en": "Apex Legends",
+    "kind": "Hero Shooter",
+    "accounts": []
+  },
+  {
+    "name": "绝地求生",
+    "en": "PUBG: BATTLEGROUNDS",
+    "kind": "Battle Royale",
+    "accounts": []
+  },
+  {
+    "name": "守望先锋",
+    "en": "Overwatch",
+    "kind": "Hero Shooter",
+    "accounts": []
+  },
+  {
+    "name": "Steam",
+    "en": "",
+    "kind": "Platform",
+    "accounts": []
+  },
+  {
+    "name": "地下城与勇士",
+    "en": "Dungeon & Fighter",
+    "kind": "Action RPG",
+    "accounts": []
+  },
+  {
+    "name": "穿越火线",
+    "en": "CrossFire",
+    "kind": "FPS",
+    "accounts": []
+  }
+]

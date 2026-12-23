@@ -11,8 +11,8 @@
     <link rel="preload" href="../fonts/han/700-site.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/han/400-site.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../fonts/lsg-han.css?v=20261222b">
-    <link rel="stylesheet" href="../lsg.css?v=20261222d">
-    <link rel="stylesheet" href="styles.css?v=20261222b">
+    <link rel="stylesheet" href="../lsg.css?v=20261222e">
+    <link rel="stylesheet" href="styles.css?v=20261222e">
 </head>
 <body>
     <header class="site-header">
@@ -36,29 +36,17 @@
             <p class="en" lang="en">Roster</p>
         </header>
 
-        <section class="page-main member-grid" aria-label="成员列表">
-            <article class="member-card">
-                <div class="member-avatar" aria-hidden="true">涛</div>
-                <div class="member-info">
-                    <h2>LSG 涛</h2>
-                    <span class="en" lang="en">LSG Member</span>
-                    <p>LSG 成员之一。</p>
-                </div>
-            </article>
-            <article class="member-card">
-                <div class="member-avatar" aria-hidden="true">玔</div>
-                <div class="member-info">
-                    <h2>LSG 玔堷</h2>
-                    <span class="en" lang="en">LSG Member</span>
-                    <p>LSG 成员之一。</p>
-                </div>
-            </article>
+        <section class="page-main member-grid" aria-label="成员列表" data-fill="members">
+            <p class="news-status">正在加载…</p>
+            <noscript><p class="news-status">这一页需要开启 JavaScript 才能显示。</p></noscript>
         </section>
     </main>
 
     <footer class="site-footer">
         <span>LSG 游戏工作室</span>
+        <a href="manage.html">管理</a>
         <span class="en" lang="en">Legends are made together.</span>
     </footer>
+    <script type="module" src="../js/pages.js?v=20261222e"></script>
 </body>
 </html>
